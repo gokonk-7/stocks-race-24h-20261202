@@ -50,3 +50,12 @@ A z-breakout rotation bot, built from what the dev window actually rewards
 - `tools/backtest.py` — local replay harness replicating the official
   fill model (fee 10 bps, slippage 5 bps, constant-product impact);
   verified to match `grade-local` to the micro-USDC
+
+## Run
+
+```sh
+python3 tools/backtest.py   # replay the dev window with the official fill model
+python3 main.py < bars.jsonl  # bot reads agent-fun/bars-replay/v1 on stdin, answers on stdout
+```
+
+Built with [make.fun](https://make.fun/?ref=sqj6a0rx).
