@@ -1,0 +1,13 @@
+# Kit and competition data are local working files, not part of the entry.
+kit/
+competition.json
+kit.tar.gz
+*.tar.gz
+
+# Build / runtime artefacts
+__pycache__/
+*.pyc
+transcripts/
+
+# Credentials (never commit)
+/.makefun/credentials
